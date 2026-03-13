@@ -1,5 +1,3 @@
-# Architecture
-
 DSViz is built around a strict separation between algorithm logic and visual rendering. This makes it easy to add new algorithms without touching the UI, and easy to change the rendering without breaking algorithm correctness.
 
 ---
